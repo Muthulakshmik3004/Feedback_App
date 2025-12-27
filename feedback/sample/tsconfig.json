@@ -1,0 +1,27 @@
+{
+  "extends": "expo/tsconfig.base",
+
+  "compilerOptions": {
+    "strict": true,
+    "skipLibCheck": true,      // Prevent TypeScript errors from node_modules
+    "noEmit": true,            // Do not generate JS output
+    "paths": {
+      "@/*": ["./*"]
+    },
+    "forceConsistentCasingInFileNames": true
+  },
+
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+  ],
+
+  "exclude": [
+    "node_modules",            // Prevent VS Code from checking node_modules
+    "**/__mocks__/*",
+    "**/__tests__/*",
+    "**/__rsc_tests__/*"
+  ]
+}
