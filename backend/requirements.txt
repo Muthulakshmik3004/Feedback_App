@@ -1,0 +1,6 @@
+Django
+djangorestframework
+mongoengine
+pymongo
+django-rest-framework-mongoengine
+python-dotenv
