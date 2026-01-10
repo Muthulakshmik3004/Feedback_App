@@ -33,7 +33,7 @@ SECRET_KEY = 'django-insecure-d&e_&ek85kf+ypwr(g2bu!k)_k0#de%)xq0sw9is5da+drc@0n
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*', 'localhost', '127.0.0.1', '192.168.1.183', '192.168.1.184', '10.0.2.2']
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -165,7 +165,7 @@ class CustomTLSEmailBackend(EmailBackend):
             return False
 
 # Email configuration
-EMAIL_BACKEND = 'backend.settings.CustomTLSEmailBackend'  # Use custom backend for self-signed certificates
+EMAIL_BACKEND = 'backend.settings.CustomTLSEmailBackend'  # Use custom backend for self-signed certificates # Use env or custom backend for self-signed certificates
 EMAIL_HOST = os.getenv('EMAIL_HOST')
 EMAIL_PORT = int(os.getenv('EMAIL_PORT', 587))
 EMAIL_USE_TLS = os.getenv('EMAIL_USE_TLS') == 'True'

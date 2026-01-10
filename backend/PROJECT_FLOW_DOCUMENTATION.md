@@ -235,8 +235,8 @@ Backend saves to MongoDB → Success alert → Form resets
 ## Network Configuration
 
 ### Frontend API Base URLs
-- **Login**: `http://10.0.2.2:8000/api/login/` (Android emulator)
-- **Feedback**: `http://192.168.1.148:8000/api/feedback/` (Local network IP)
+- **Login**: `http://192.168.1.24:8000/api/login/` (Android emulator)
+- **Feedback**: `http://192.168.1.24:8000/api/feedback/` (Local network IP)
 
 **Note:** Different IPs are used for login vs feedback - this should be standardized in production.
 
